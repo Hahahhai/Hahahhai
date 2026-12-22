@@ -4,7 +4,7 @@
     <strong>Currently Diploma Student (Year 1, Sem 3) </strong> • Exploring Python & AI, Networking,Cybersecurity
   </p>
   <p>
-    <a href="[https://YOUR-VERCEL-PORTFOLIO.vercel.app](https://chris-introduction.vercel.app/)">
+    <a href="https://chris-introduction.vercel.app/">
       <img src="https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
     <a href="https://github.com/Hahahhai">
